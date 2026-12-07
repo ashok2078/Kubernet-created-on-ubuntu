@@ -1,4 +1,5 @@
 # Node.js & PostgreSQL Deployment on Kubernetes (WSL2 + Docker Desktop)
+<img width="2784" height="1318" alt="image" src="https://github.com/user-attachments/assets/aef695b5-7b64-44b3-b732-cb9dafb28277" />
 
 A containerized Node.js (Express + pg ) web application deployed on a local Kubernetes cluster docker-desktop inside Ubuntu WSL2, connected to a PostgreSQL database pod via Kubernetes internal DNS and automated with a startup script.
 
